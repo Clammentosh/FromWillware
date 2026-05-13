@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d448baf87609b4ba8846a040ea1d4d54, type: 3}
+  m_Name: Sword
+  m_EditorClassIdentifier: 
+  Name: "\u76F4\u5251"
+  Damage: 20
+  ConsumingStamina: 30
+  Introduction: "\u4E3A\u738B\u7684\u8C61\u5F81"
+  WeaponPrefab: {fileID: 7948195517960647809, guid: 7a90fb7c151bd45e2ab01ec2460eedcd, type: 3}
+  combo1: {fileID: 7400000, guid: 9497d1a8fd28c441182adea12940a3a9, type: 2}
+  combo2: {fileID: 7400000, guid: 9f2a43d3d027e476db8c7f1a41d944b7, type: 2}
+  combo3: {fileID: 7400000, guid: 5b60438ce581145789173e64a6b96439, type: 2}
+  idle: {fileID: 0}
+  run: {fileID: -203655887218126122, guid: 2a64018afc0ee4f60b7886cd60f97eca, type: 3}
+  walk: {fileID: 0}

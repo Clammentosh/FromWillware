@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7701b5b22aa7f4fe58a1a84aa3c7c102, type: 3}
+  m_Name: Exp_Potion
+  m_EditorClassIdentifier: 
+  Name: "\u7ECF\u9A8C\u74F6"
+  Kind: 0
+  MaxCount: 10
+  Icon: {fileID: 21300000, guid: a41413657dfc346d9b90a17719842187, type: 3}
+  Description: 
+  ExpGet: 250
